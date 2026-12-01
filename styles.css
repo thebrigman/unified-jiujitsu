@@ -181,7 +181,7 @@ h4 { font-size: 1.05rem; font-weight: 700; letter-spacing: .14em; }
 .hero::before {
   content: ""; position: absolute; inset: 0;
   background: var(--hero-img, none) center / cover no-repeat;
-  opacity: .32;
+  /* opacity: .32; */
 }
 .hero::after {
   content: ""; position: absolute; inset: 0;
@@ -254,6 +254,14 @@ h4 { font-size: 1.05rem; font-weight: 700; letter-spacing: .14em; }
 }
 .card:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -18px rgba(0,0,0,.35); }
 .card p { color: var(--muted); }
+/* Card photo: add class="card has-img" and an <img class="card-img"> as the first child */
+.card.has-img { overflow: hidden; }
+.card-img {
+  display: block;
+  width: calc(100% + 4rem); max-width: none;
+  margin: -2rem -2rem 1.5rem;
+  aspect-ratio: 16 / 9; object-fit: cover;
+}
 .belt {
   position: relative; width: 84px; height: 12px; border-radius: 2px;
   background: var(--c); margin-bottom: 1.4rem;
